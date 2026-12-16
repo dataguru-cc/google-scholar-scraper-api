@@ -72,47 +72,122 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "page": 0,
-  "year_from": 0,
-  "year_to": 0,
-  "search_url": "https://example.com/...",
-  "total_results": 0,
-  "has_next_page": false,
-  "result_count": 0,
+  "query": "attention is all you need",
+  "page": 1,
+  "year_from": 2017,
+  "year_to": 2024,
+  "search_url": "https://scholar.google.com/scholar?hl=en&q=attention+is+all+you+need&num=10&as_ylo=2017&as_yhi=2024",
+  "total_results": 17000,
+  "has_next_page": true,
+  "result_count": 10,
   "results": [
     {
-      "position": 0,
-      "result_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
-      "type": "string",
+      "position": 1,
+      "result_id": "5Gohgn6QFikJ",
+      "title": "Attention is all you need",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/7181-attention-is",
+      "type": null,
       "authors": [
         {
-          "name": "string",
-          "author_id": "1234567890",
-          "profile_url": "https://example.com/..."
+          "name": "A Vaswani",
+          "author_id": "oR9sCGYAAAAJ",
+          "profile_url": "https://scholar.google.com/citations?user=oR9sCGYAAAAJ&hl=en"
+        },
+        {
+          "name": "N Shazeer",
+          "author_id": "wsGvgA8AAAAJ",
+          "profile_url": "https://scholar.google.com/citations?user=wsGvgA8AAAAJ&hl=en"
         }
       ],
-      "byline": "string",
-      "publication": "string",
-      "year": 0,
-      "source": "string",
-      "snippet": "string",
-      "cited_by_count": 0,
-      "cited_by_url": "https://example.com/...",
-      "cites_id": "1234567890",
-      "cluster_id": "1234567890",
-      "related_articles_url": "https://example.com/...",
-      "versions_count": 0,
-      "versions_url": "https://example.com/...",
+      "byline": "A Vaswani, N Shazeer, N Parmar… - Advances in neural …, 2017 - proceedings.neurips.cc",
+      "publication": "Advances in neural …",
+      "year": 2017,
+      "source": "proceedings.neurips.cc",
+      "snippet": "… to attend to all positions in the decoder up to and including that position. We need to prevent … We implement this inside of scaled dot-product attention by masking out (setting to −∞)",
+      "cited_by_count": 289497,
+      "cited_by_url": "https://scholar.google.com/scholar?cites=2960712678066186980&as_sdt=2005&sciodt=0,5&hl=en",
+      "cites_id": "2960712678066186980",
+      "cluster_id": "2960712678066186980",
+      "related_articles_url": "https://scholar.google.com/scholar?q=related:5Gohgn6QFikJ:scholar.google.com/&scioq=attention+is+all+you+need&hl=en&as_sdt=0,5&as_ylo=2017&as_yhi=2024",
+      "versions_count": 26,
+      "versions_url": "https://scholar.google.com/scholar?cluster=2960712678066186980&hl=en&as_sdt=0,5&as_ylo=2017&as_yhi=2024",
       "resources": [
         {
-          "file_format": "string",
-          "domain": "string",
-          "url": "https://example.com/..."
+          "file_format": "PDF",
+          "domain": "neurips.cc",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf?src_trk=em66c5166b7bad47.12959706424423622"
         }
       ]
+    },
+    {
+      "position": 3,
+      "result_id": "D1xX6ZDIyDIJ",
+      "title": "Hopfield networks is all you need",
+      "url": "https://arxiv.org/abs/2008.02217",
+      "type": null,
+      "authors": [
+        {
+          "name": "H Ramsauer",
+          "author_id": "N9fjFCUAAAAJ",
+          "profile_url": "https://scholar.google.com/citations?user=N9fjFCUAAAAJ&hl=en"
+        },
+        {
+          "name": "B Schäfl",
+          "author_id": "v-p4TbEAAAAJ",
+          "profile_url": "https://scholar.google.com/citations?user=v-p4TbEAAAAJ&hl=en"
+        }
+      ],
+      "byline": "H Ramsauer, B Schäfl, J Lehner, P Seidl… - arXiv preprint arXiv …, 2020 - arxiv.org",
+      "publication": "arXiv preprint arXiv …",
+      "year": 2020,
+      "source": "arxiv.org",
+      "snippet": "… We first define what we mean by storing and retrieving patterns using a modern Hopfield … In contrast to the these binary modern Hopfield networks, we focus on modern Hopfield",
+      "cited_by_count": 1379,
+      "cited_by_url": "https://scholar.google.com/scholar?cites=3659395221954190351&as_sdt=2005&sciodt=0,5&hl=en",
+      "cites_id": "3659395221954190351",
+      "cluster_id": "3659395221954190351",
+      "related_articles_url": "https://scholar.google.com/scholar?q=related:D1xX6ZDIyDIJ:scholar.google.com/&scioq=attention+is+all+you+need&hl=en&as_sdt=0,5&as_ylo=2017&as_yhi=2024",
+      "versions_count": 7,
+      "versions_url": "https://scholar.google.com/scholar?cluster=3659395221954190351&hl=en&as_sdt=0,5&as_ylo=2017&as_yhi=2024",
+      "resources": [
+        {
+          "file_format": "PDF",
+          "domain": "arxiv.org",
+          "url": "https://arxiv.org/pdf/2008.02217"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "result_id": "XgA0_X3oveMJ",
+      "title": "Attention is all you need study notes",
+      "url": null,
+      "type": "CITATION][C",
+      "authors": [
+        {
+          "name": "A Vaswani",
+          "author_id": "oR9sCGYAAAAJ",
+          "profile_url": "https://scholar.google.com/citations?user=oR9sCGYAAAAJ&hl=en"
+        },
+        {
+          "name": "N Shazeer",
+          "author_id": "wsGvgA8AAAAJ",
+          "profile_url": "https://scholar.google.com/citations?user=wsGvgA8AAAAJ&hl=en"
+        }
+      ],
+      "byline": "A Vaswani, N Shazeer, N Parmar, J Uszkoreit, L Jones… - Attention Is All You Need …, 2023",
+      "publication": "Attention Is All You Need …",
+      "year": 2023,
+      "source": null,
+      "snippet": null,
+      "cited_by_count": 10,
+      "cited_by_url": "https://scholar.google.com/scholar?cites=16410528245024555102&as_sdt=2005&sciodt=0,5&hl=en",
+      "cites_id": "16410528245024555102",
+      "cluster_id": "16410528245024555102",
+      "related_articles_url": "https://scholar.google.com/scholar?q=related:XgA0_X3oveMJ:scholar.google.com/&scioq=attention+is+all+you+need&hl=en&as_sdt=0,5&as_ylo=2017&as_yhi=2024",
+      "versions_count": null,
+      "versions_url": null,
+      "resources": []
     }
   ],
   "_metadata": {
@@ -159,69 +234,121 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "author_id": "1234567890",
-  "name": "string",
-  "profile_url": "https://example.com/...",
-  "affiliation": "string",
+  "author_id": "JicYPdAAAAAJ",
+  "name": "Geoffrey Hinton",
+  "profile_url": "https://scholar.google.com/citations?user=JicYPdAAAAAJ&hl=en",
+  "affiliation": "Emeritus Prof. Computer Science, University of Toronto",
   "organization": {
-    "name": "string",
-    "org_id": "1234567890",
-    "url": "https://example.com/..."
+    "name": "University of Toronto",
+    "org_id": "8515235176732148308",
+    "url": "https://scholar.google.com/citations?view_op=view_org&hl=en&org=8515235176732148308"
   },
-  "email_domain": "user@example.com",
-  "homepage": "string",
-  "photo": "string",
+  "email_domain": "cs.toronto.edu",
+  "homepage": "http://www.cs.toronto.edu/~hinton",
+  "photo": "https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=JicYPdAAAAAJ&citpid=2",
   "interests": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "machine learning",
+      "url": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning"
+    },
+    {
+      "name": "psychology",
+      "url": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:psychology"
+    },
+    {
+      "name": "artificial intelligence",
+      "url": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence"
     }
   ],
   "metrics": {
-    "recent_since_year": 0,
+    "recent_since_year": 2021,
     "citations": {
-      "all": 0,
-      "recent": 0
+      "all": 1125746,
+      "recent": 657768
     },
     "h_index": {
-      "all": 0,
-      "recent": 0
+      "all": 197,
+      "recent": 134
     },
     "i10_index": {
-      "all": 0,
-      "recent": 0
+      "all": 559,
+      "recent": 410
     }
   },
   "citations_per_year": [
     {
-      "year": 0,
-      "citations": 0
+      "year": 1990,
+      "citations": 3494
+    },
+    {
+      "year": 1991,
+      "citations": 3780
+    },
+    {
+      "year": 1992,
+      "citations": 4161
     }
   ],
   "co_authors": [
     {
-      "name": "string",
-      "author_id": "1234567890",
-      "affiliation": "string",
-      "email_domain": "user@example.com",
-      "profile_url": "https://example.com/..."
+      "name": "Terrence Sejnowski",
+      "author_id": "m1qAiOUAAAAJ",
+      "affiliation": "Francis Crick Professor, Salk Institute, Distingished Professor, UC San Diego",
+      "email_domain": "salk.edu",
+      "profile_url": "https://scholar.google.com/citations?user=m1qAiOUAAAAJ&hl=en"
+    },
+    {
+      "name": "George E. Dahl",
+      "author_id": "ghbWy-0AAAAJ",
+      "affiliation": "Google Inc.",
+      "email_domain": "google.com",
+      "profile_url": "https://scholar.google.com/citations?user=ghbWy-0AAAAJ&hl=en"
+    },
+    {
+      "name": "Vinod Nair",
+      "author_id": "RnoIxUwAAAAJ",
+      "affiliation": "Research Scientist, DeepMind",
+      "email_domain": "google.com",
+      "profile_url": "https://scholar.google.com/citations?user=RnoIxUwAAAAJ&hl=en"
+    }
+  ],
+  "publications": [
+    {
+      "position": 1,
+      "title": "Imagenet classification with deep convolutional neural networks",
+      "citation_id": "JicYPdAAAAAJ:VN7nJs4JPk0C",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JicYPdAAAAAJ&citation_for_view=JicYPdAAAAAJ%3AVN7nJs4JPk0C",
+      "authors": "A Krizhevsky, I Sutskever, GE Hinton",
+      "publication": "Advances in neural information processing systems 25",
+      "year": 2012,
+      "cited_by_count": 204442,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2071317309766942398,1036029811429977192,13351982974043817797,1245391189097672202"
+    },
+    {
+      "position": 2,
+      "title": "Deep learning",
+      "citation_id": "JicYPdAAAAAJ:C-SEpTPhZ1wC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JicYPdAAAAAJ&citation_for_view=JicYPdAAAAAJ%3AC-SEpTPhZ1wC",
+      "authors": "Y LeCun, Y Bengio, G Hinton",
+      "publication": "Nature 521 (7553), 436-44",
+      "year": 2015,
+      "cited_by_count": 125850,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5362332738201102290"
+    },
+    {
+      "position": 3,
+      "title": "Visualizing data using t-SNE",
+      "citation_id": "JicYPdAAAAAJ:ZeXyd9-uunAC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JicYPdAAAAAJ&citation_for_view=JicYPdAAAAAJ%3AZeXyd9-uunAC",
+      "authors": "L van der Maaten, G Hinton",
+      "publication": "Journal of Machine Learning Research 9 (Nov), 2579-2605",
+      "year": 2008,
+      "cited_by_count": 74349,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=487516874590466294,14270678001885118036,14096551975606545794,2979844096647099108,3174238712392571589,2839634327124015288"
     }
   ],
   "sort": "cited",
-  "publication_count": 0,
-  "publications": [
-    {
-      "position": 0,
-      "title": "string",
-      "citation_id": "1234567890",
-      "url": "https://example.com/...",
-      "authors": "string",
-      "publication": "string",
-      "year": 0,
-      "cited_by_count": 0,
-      "cited_by_url": "https://example.com/..."
-    }
-  ],
+  "publication_count": 20,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
