@@ -1,8 +1,8 @@
 """Google Scholar scraper API: asyncio + httpx example.
 
 Runs DataGuru's Google Scholar APIs and prints the JSON they return:
-  - Google Scholar Article Search: $0.02 per successful request ($20.00 per 1,000)
-  - Google Scholar Author Details: $0.02 per successful request ($20.00 per 1,000)
+  - Google Scholar Article Search: $0.006 per successful request ($6.00 per 1,000)
+  - Google Scholar Author Details: $0.0053 per successful request ($5.30 per 1,000)
 
 Setup:
     pip install -r requirements.txt

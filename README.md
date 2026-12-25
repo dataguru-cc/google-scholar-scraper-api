@@ -2,14 +2,14 @@
 
 Scrape Google Scholar with a JSON API. This repo has working Python examples for DataGuru's Google Scholar scraper APIs: Google Scholar Article Search and Google Scholar Author Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.02 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0053 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Google Scholar APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Google Scholar Article Search](#google-scholar-article-search) | Search Google Scholar by keyword and get matching articles, books and citations with authors and their profile ids, publication venue, year, snippet, citation count, related and version links, and full-text PDF/HTML links. | $0.02 | [https://dataguru.cc/apis/googlescholar-article-search/](https://dataguru.cc/apis/googlescholar-article-search/) |
-| [Google Scholar Author Details](#google-scholar-author-details) | Get a researcher's Google Scholar profile, including affiliation, verified email domain, homepage, research interests, citation count, h-index and i10-index, citations per year, co-authors and publications with citation counts. | $0.02 | [https://dataguru.cc/apis/googlescholar-author-details/](https://dataguru.cc/apis/googlescholar-author-details/) |
+| [Google Scholar Article Search](#google-scholar-article-search) | Search Google Scholar by keyword and get matching articles, books and citations with authors and their profile ids, publication venue, year, snippet, citation count, related and version links, and full-text PDF/HTML links. | $0.006 | [https://dataguru.cc/apis/googlescholar-article-search/](https://dataguru.cc/apis/googlescholar-article-search/) |
+| [Google Scholar Author Details](#google-scholar-author-details) | Get a researcher's Google Scholar profile, including affiliation, verified email domain, homepage, research interests, citation count, h-index and i10-index, citations per year, co-authors and publications with citation counts. | $0.0053 | [https://dataguru.cc/apis/googlescholar-author-details/](https://dataguru.cc/apis/googlescholar-author-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search Google Scholar by keyword and get matching articles, books and citations with authors and their profile ids, publication venue, year, snippet, citation count, related and version links, and full-text PDF/HTML links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlescholar/articles/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.006 per successful request ($6.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/googlescholar-article-search/
 - Documentation: https://dataguru.cc/documentation/googlescholar-article-search/
@@ -208,7 +208,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a researcher's Google Scholar profile, including affiliation, verified email domain, homepage, research interests, citation count, h-index and i10-index, citations per year, co-authors and publications with citation counts.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlescholar/authors/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0053 per successful request ($5.30 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/googlescholar-author-details/
 - Documentation: https://dataguru.cc/documentation/googlescholar-author-details/
